@@ -910,3 +910,4 @@
 3802	SKIPPED	Jalebi Episode 1	HTTP error 404: 404 Client Error: Not Found for url: https://video.maalcdn.com/Rabbit/Jalebi/Jalebi%20Episode%201.mp4
 3803	UPLOADED	Adhuri Pyaas Episode 2
 3804	UPLOADED	Adhuri Pyaas Episode 1
+5000	UPLOADED	Estate Manager Episode 2
