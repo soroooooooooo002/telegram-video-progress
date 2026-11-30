@@ -831,3 +831,4 @@
 7883	FAILED	URL item 7883	https://bindasmood.com/entry-mein-galti-hotsite-originals-2022-hot-web-series-ep-2	All video sources failed: 404 Client Error: Not Found for url: https://cdn2.ixifile.xyz/1/Entry%20Mein%20Galti%20ep2.mp4
 7884	FAILED	URL item 7884	https://bindasmood.com/entry-mein-galti-hotsite-originals-2022-hot-web-series-ep-3	All video sources failed: 404 Client Error: Not Found for url: https://cdn2.ixifile.xyz/1/Entry%20Mein%20Galti%20ep3.mp4
 7885	FAILED	URL item 7885	https://bindasmood.com/entry-mein-galti-hotsite-originals-2022-hot-web-series-ep-4	All video sources failed: 404 Client Error: Not Found for url: https://cdn2.ixifile.xyz/1/Entry%20Mein%20Galti%20ep4.mp4
+7886	UPLOADED	Orchid Villa Cineprime 2022 Hindi Hot Web Series Episode 1	https://bindasmood.com/orchid-villa-cineprime-2022-hindi-hot-web-series-episode-1	
