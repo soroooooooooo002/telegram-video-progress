@@ -804,3 +804,4 @@
 7856	FAILED	URL item 7856	https://bindasmood.com/teenager-love-faadu-cinema-originals-2022-hindi-hot-short-film	All video sources failed: 404 Client Error: Not Found for url: https://cdn2.ixifile.xyz/1/TEENAGER%20LOVE-faadu-cinema.mp4
 7857	UPLOADED	Divorce Faadu Cinema Originals 2022 Hindi Hot Short Film	https://bindasmood.com/divorce-faadu-cinema-originals-2022-hindi-hot-short-film	
 7858	UPLOADED	Sali Puri Gharwali Faadu Cinema Originals 2022 Hindi Short Film	https://bindasmood.com/sali-puri-gharwali-faadu-cinema-originals-2022-hindi-short-film	
+7859	UPLOADED	Suhagrat Faadu Cinema Originals 2022 Hindi Hot Short Film	https://bindasmood.com/suhagrat-faadu-cinema-originals-2022-hindi-hot-short-film	
