@@ -2295,3 +2295,4 @@
 9314	FAILED	URL item 9314	https://bindasmood.com/bhoot-ka-saboot-2021-uflix-hindi-hot-web-series	All video sources failed: HTTPConnectionPool(host='https', port=80): Max retries exceeded with url: //ixifile.xyz/indian/june-21/bhoot%20ka%20saboot%202021%20s1.mp4 (Caused by NameResolutionError("HTTPConnection(host='https', port=80): Failed to resolve 'https' ([Errno -2] Name or service not known)"))
 9315	UPLOADED	Kamli 2021 Episode 1 Hindi Hot Web Series Hotsite Originals	https://bindasmood.com/kamli-2021-episode-1-hindi-hot-web-series-hotsite-originals	
 9316	UPLOADED	Kamli 2021 Episode 2 Hindi Hot Web Series Hotsite Originals	https://bindasmood.com/kamli-2021-episode-2-hindi-hot-web-series-hotsite-originals	
+9317	UPLOADED	Riwaz 2021 Cinema Dosti Gold Originals Hindi Hot Web Series	https://bindasmood.com/riwaz-2021-cinema-dosti-gold-originals-hindi-hot-web-series	
