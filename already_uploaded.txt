@@ -2310,3 +2310,4 @@
 9329	UPLOADED	Triyacharitra 2021 Laddoo Originals Hindi Hot Short Film	https://bindasmood.com/triyacharitra-2021-laddoo-originals-hindi-hot-short-film	
 9330	UPLOADED	Galti 2021 Laddoo Originals Hindi Hot Web Series Season1 Ep1	https://bindasmood.com/galti-2021-laddoo-originals-hindi-hot-web-series-season1-ep1	
 9331	UPLOADED	I Am Sorry 2021 Ochaskaa Originals Hindi Hot Short Film	https://bindasmood.com/i-am-sorry-2021-ochaskaa-originals-hindi-hot-short-film	
+9332	FAILED	URL item 9332	https://bindasmood.com/daldal-2021-ochaskaa-originals-hindi-hot-short-film	All video sources failed: ('Connection broken: IncompleteRead(8322635 bytes read, 8454581 more expected)', IncompleteRead(8322635 bytes read, 8454581 more expected))
